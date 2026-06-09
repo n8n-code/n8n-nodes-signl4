@@ -1,0 +1,11 @@
+export { alertsDescription } from './alerts';
+export { categoriesDescription } from './categories';
+export { dutiesDescription } from './duties';
+export { eventsDescription } from './events';
+export { prepaidDescription } from './prepaid';
+export { scriptsDescription } from './scripts';
+export { subscriptionsDescription } from './subscriptions';
+export { teamsDescription } from './teams';
+export { teamsMembershipsDescription } from './teams-memberships';
+export { usersDescription } from './users';
+export { webhooksDescription } from './webhooks';
